@@ -1,0 +1,44 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+
+# pnpm lockfile and stores
+.pnpm-debug.log*
+.pnpm/
+
+# Output directories
+dist/
+build/
+coverage/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Dependency directories
+/.pnp
+.pnp.js
+
+# Workspace app/package outputs
+/apps/api/dist/
+/apps/web/.next/
+/apps/web/out/
+/packages/**/dist/
+/packages/**/build/
+/packages/**/coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
